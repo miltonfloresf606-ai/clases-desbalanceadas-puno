@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# Excel completo (133 MB): supera el limite de GitHub; se usa el extracto de Puno
+data/raw/ENA_2014_2025_cultivos.xlsx
+# Se regenera al ejecutar src/04_tecnicas_balanceo.py (4 MB)
+results/tables/04_probabilidades_prueba.csv

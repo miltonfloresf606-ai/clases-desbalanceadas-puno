@@ -1,0 +1,7 @@
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+imbalanced-learn>=0.12
+matplotlib>=3.8
+python-calamine>=0.2
+tabulate>=0.9
