@@ -1,0 +1,6 @@
+Metodo,Accuracy,Precision,Recall,F1-score,F1 macro,Balanced Accuracy,PR-AUC
+Sin balanceo,0.898,0.764,0.393,0.519,0.731,0.687,0.593
+Undersampling,0.799,0.385,0.746,0.508,0.691,0.776,0.594
+Oversampling,0.799,0.381,0.713,0.497,0.685,0.763,0.586
+SMOTE,0.788,0.367,0.718,0.486,0.676,0.759,0.575
+Class Weight,0.788,0.369,0.732,0.491,0.679,0.765,0.587
